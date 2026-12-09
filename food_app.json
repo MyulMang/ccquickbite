@@ -1,0 +1,151 @@
+{
+  "next_id": {
+    "places": 3,
+    "restaurants": 4,
+    "menu_items": 12,
+    "orders": 2
+  },
+  "places": [
+    {
+      "id": 1,
+      "name": "Batangas City",
+      "kind": "Place",
+      "photo": null
+    },
+    {
+      "id": 2,
+      "name": "Lipa Town Center",
+      "kind": "Landmark",
+      "photo": null
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Burger Barn",
+      "place_id": 1,
+      "photo": null
+    },
+    {
+      "id": 2,
+      "name": "Noodle House",
+      "place_id": 2,
+      "photo": null
+    },
+    {
+      "id": 3,
+      "name": "Lutong Pinoy",
+      "place_id": 2,
+      "photo": null
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 1,
+      "restaurant_id": 1,
+      "name": "Classic Burger",
+      "price": 120.0,
+      "photo": null
+    },
+    {
+      "id": 2,
+      "restaurant_id": 1,
+      "name": "Fries",
+      "price": 60.0,
+      "photo": null
+    },
+    {
+      "id": 3,
+      "restaurant_id": 1,
+      "name": "Iced Tea",
+      "price": 45.0,
+      "photo": null
+    },
+    {
+      "id": 4,
+      "restaurant_id": 2,
+      "name": "Beef Noodle Soup",
+      "price": 150.0,
+      "photo": null
+    },
+    {
+      "id": 5,
+      "restaurant_id": 2,
+      "name": "Dumplings (6 pcs)",
+      "price": 90.0,
+      "photo": null
+    },
+    {
+      "id": 6,
+      "restaurant_id": 2,
+      "name": "Bottled Water",
+      "price": 25.0,
+      "photo": null
+    },
+    {
+      "id": 7,
+      "restaurant_id": 3,
+      "name": "Chicken Adobo with Rice",
+      "price": 85.0,
+      "photo": null
+    },
+    {
+      "id": 8,
+      "restaurant_id": 3,
+      "name": "Pork Sinigang with Rice",
+      "price": 100.0,
+      "photo": null
+    },
+    {
+      "id": 9,
+      "restaurant_id": 3,
+      "name": "Lumpiang Shanghai (3 pcs)",
+      "price": 40.0,
+      "photo": null
+    },
+    {
+      "id": 10,
+      "restaurant_id": 3,
+      "name": "Sago't Gulaman",
+      "price": 30.0,
+      "photo": null
+    },
+    {
+      "id": 11,
+      "restaurant_id": 3,
+      "name": "Extra Rice",
+      "price": 15.0,
+      "photo": null
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Juan Dela Cruz",
+      "address": "21 Maharlika Street, near Lipa Town Center",
+      "restaurant": "Lutong Pinoy",
+      "subtotal": 315.0,
+      "delivery_fee": 49.0,
+      "tax": 37.8,
+      "total": 401.8,
+      "created_at": "2026-12-10 00:32:06",
+      "items": [
+        {
+          "name": "Chicken Adobo with Rice",
+          "price": 85.0,
+          "qty": 1
+        },
+        {
+          "name": "Pork Sinigang with Rice",
+          "price": 100.0,
+          "qty": 2
+        },
+        {
+          "name": "Sago't Gulaman",
+          "price": 30.0,
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}
